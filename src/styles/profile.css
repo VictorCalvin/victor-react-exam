@@ -1,0 +1,158 @@
+/* profile.css */
+.profile-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 25px;
+  align-items: start;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+@media (max-width: 980px) {
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .form-row,
+  .form-row-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-primary {
+    width: 100%;
+    float: none;
+  }
+
+  .profile-card {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
+
+.form-group label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #aaa;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #555;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #23CCEF;
+}
+
+.form-group input:disabled {
+  background: #f8f8f8;
+  color: #bbb;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-row-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+.btn-primary {
+  background: #23CCEF;
+  color: #fff;
+  border: none;
+  padding: 11px 28px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  float: right;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover {
+  background: #1ab5d8;
+}
+
+/* Profile Card */
+.profile-card {
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.profile-card-cover {
+  height: 130px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.profile-card-body {
+  padding: 60px 20px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  position: absolute;
+  top: -45px;
+  left: 50%;
+  transform: translateX(-50%);
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.profile-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 3px;
+}
+
+.profile-username {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+.profile-bio {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.profile-socials {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  font-size: 18px;
+  color: #aaa;
+}
+
+.profile-socials a:hover { color: #333; }
